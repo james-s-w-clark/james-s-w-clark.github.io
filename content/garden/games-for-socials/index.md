@@ -1,7 +1,7 @@
 ---
 title: "Games for work socials"
 date: 2022-08-01
-lastmod: 2022-11-05
+lastmod: 2026-12-12
 draft: false
 garden_tags: ["team"]
 summary: "... let's play! (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
@@ -18,6 +18,7 @@ It's been a few years now since COVID started, and we've all tried lots of games
 
 | Game | Rating / 5 stars | Description |
 | --- | --- | --- |
+| [My Game Closet](https://mygamecloset.com/) | ? | A free, ad-free collection of ~170 browser-based card, board, dice, word, puzzle, and party games — no accounts or downloads required, just share a room link to play with friends. |
 | [TagPro](https://tagpro.koalabeast.com/) | 5 | Gameplay will be 90% of the focus of your social. Great fun - be sure to make an account and change your name so you can get more teamwork going on! |
 | [VirtualVacation](https://virtualvacation.us) | 4 | Like GeoGuessr, but with a video - and everyone can have their own guess! |
 | [GeoGuessr](https://www.geoguessr.com) | 4 | Move around Google Maps Streetview and work as a team to guess where you are! |
